@@ -13,7 +13,7 @@
       <span class="card-genre">{{ juego.genero }}</span>
       <h3 class="card-title">{{ juego.nombre }}</h3>
       <p class="card-id">ID: {{ juego.id }}</p>
-      <p class="card-id">Descripcion: {{ juego.descripcion }}</p>
+      <p class="card-id">des: {{ juego.des }}</p>
     </div>
 
     <div class="card-actions">

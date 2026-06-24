@@ -25,7 +25,7 @@ body {
 .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border-radius: 8px; border: none; font-size: 0.875rem; font-weight: 600; cursor: pointer; transition: opacity 0.15s, transform 0.1s; }
 .btn:hover  { opacity: 0.85; }
 .btn:active { transform: scale(0.97); }
-.btn-primary   { background: #22293c; color: #fff; }
+.btn-primary   { background: #cd8323; color: #fff; }
 .btn-secondary { background: #2a2a35; color: #ccc; }
 .btn-edit      { background: #5573c4; color: #fff; font-size: 0.8rem; padding: 6px 12px; }
 .btn-delete    { background: #7f1d1d; color: #fca5a5; font-size: 0.8rem; padding: 6px 12px; }
